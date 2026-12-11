@@ -1,0 +1,5 @@
+{
+  "name": "Customer Churn Risk Predictor",
+  "description": "Interactive customer churn prediction and explainable SHAP feature-driver dashboard for telecom retention teams.",
+  "requestFramePermissions": []
+}
